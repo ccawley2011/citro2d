@@ -18,6 +18,7 @@ extern "C" {
 #include "c2d/base.h"
 #include "c2d/spritesheet.h"
 #include "c2d/sprite.h"
+#include "c2d/texsurface.h"
 #include "c2d/text.h"
 #include "c2d/font.h"
 

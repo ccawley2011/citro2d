@@ -26,6 +26,7 @@ target_sources(citro2d PRIVATE
 	source/base.c
 	source/font.c
 	source/spritesheet.c
+	source/texsurface.c
 	source/text.c
 )
 
